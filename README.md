@@ -3,7 +3,7 @@
 **Backend Software Engineer · Python · Django · PostgreSQL**
 Moving into **GenAI engineering**: building LLM-powered applications on solid backend foundations.
 
-🌐 **[harishmurugan.com](https://harishmurugan.com)** &nbsp;·&nbsp; 💼 3+ years full-time backend, plus 4 years of industry internship &nbsp;·&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/harishbytes/)
+🌐 **[harishmurugan.com](https://harishmurugan.com)** &nbsp;·&nbsp; 💼 3+ years full-time backend, plus a part-time internship (Dec 2022 – Apr 2023) &nbsp;·&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/harishbytes/)
 
 ---
 
