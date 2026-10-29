@@ -3,7 +3,7 @@
 **Backend Software Engineer · Python · Django · PostgreSQL**
 Moving into **GenAI engineering**: building LLM-powered applications on solid backend foundations.
 
-📍 Chennai, India &nbsp;·&nbsp; 💼 3+ years full-time backend, plus 4 years of industry internship &nbsp;·&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/harishbytes/)
+🌐 **[harishmurugan.com](https://harishmurugan.com)** &nbsp;·&nbsp; 💼 3+ years full-time backend, plus 4 years of industry internship &nbsp;·&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/harishbytes/)
 
 ---
 
@@ -21,7 +21,7 @@ I'm applying my backend experience to GenAI, focusing on systems that are reliab
 
 ## 🏗️ Production systems I've built
 
-Most of my work is in private repositories for production systems. Here's what I've shipped:
+Most of my work is in private repositories for production systems. Here's what I've shipped. **Architecture write-ups for the main ones are on [harishmurugan.com](https://harishmurugan.com/#work).**
 
 | System | What I built | Stack |
 |---|---|---|
@@ -47,10 +47,11 @@ Most of my work is in private repositories for production systems. Here's what I
 
 ## 📂 Open source
 
+- [**llm-cost-cli**](https://github.com/theharishpro/llm-cost-cli): estimates LLM token usage and compares per-request and monthly API costs across OpenAI, Anthropic and Google models
 - [**django-whois-lookup**](https://github.com/theharishpro/django-whois-lookup): Django app that fetches and formats domain WHOIS data
 - [**hbench.sh**](https://github.com/theharishpro/hbench.sh): Linux server benchmarking script
 - [**tradingstrategies**](https://github.com/theharishpro/tradingstrategies): computes technical indicators from OHLCV CSV data
 
 ---
 
-📫 Open to **Backend** and **GenAI Engineer** roles. Reach me on [LinkedIn](https://www.linkedin.com/in/harishbytes/).
+📫 Open to **Backend** and **GenAI Engineer** roles. See my work at **[harishmurugan.com](https://harishmurugan.com)** or reach me on [LinkedIn](https://www.linkedin.com/in/harishbytes/).
