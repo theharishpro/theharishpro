@@ -1,79 +1,94 @@
-<a href="https://harishmurugan.com"><img src="assets/header.svg" width="100%" alt="Harish Murugan, GCP Data Engineer: I build data pipelines businesses can trust. Python, BigQuery, PySpark. Open to work, Chennai, India."></a>
+<a href="https://harishmurugan.com"><img src="assets/header.svg" width="100%" alt="Hi, I’m Harish Murugan. I build data pipelines businesses can trust. Big data engineer in Bangalore."></a>
 
 <p align="center">
-  <a href="https://harishmurugan.com"><b>harishmurugan.com</b></a>
-  &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/harishbytes/">LinkedIn</a>
-  &nbsp;·&nbsp; Chennai, India
-  &nbsp;·&nbsp; Open to Data Engineer roles
+  <a href="https://harishmurugan.com"><b>harishmurugan.com</b></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/harishbytes/"><b>LinkedIn</b></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://harishmurugan.com/#contact"><b>Say hello</b></a>
 </p>
 
-I build batch and event-driven data pipelines on Google Cloud with **BigQuery, Dataflow, Pub/Sub, Cloud Composer and PySpark**. Behind that are 3+ years of production Python, SQL and PostgreSQL work on billing, reconciliation and LLM-powered automation.
+I’ve worked with data for more than four and a half years. For the last three and a half, I looked after the data behind billing, payments, accounting and customer support at Square Brothers. That’s where I learned to treat data like a financial record: it has to be **correct before it is fast.**
 
-<img src="assets/pipeline.svg" width="100%" alt="How I work: Ingest (Pub/Sub, Kafka, Webhooks), Orchestrate (Airflow, Composer, Celery), Transform (PySpark, Dataflow, SQL), Store (BigQuery, Snowflake, Postgres), Serve (Power BI, LLM, RAG). Impact in production: 81% better invoice field-extraction accuracy, 35% less manual ticket triage, 25% faster business reporting.">
+<img src="assets/wins.svg" width="100%" alt="81% of invoice details read correctly by AI. 35% less manual sorting of support tickets. 25% faster business reports.">
 
-### 01 / Experience
+## What I’ve built
 
-**Data Engineer** · Square Brothers Info Tech &nbsp;<sub>JUL 2023 – PRESENT</sub>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://harishmurugan.com/work/upi-payments-reconciliation/"><img src="assets/work-upi-payments-reconciliation.webp" width="100%" alt="Drawing of a phone showing a payment received"></a>
+      <h3><a href="https://harishmurugan.com/work/upi-payments-reconciliation/">Did the payment go through?</a></h3>
+      <p>A payment can look failed on the customer’s screen while the money has already arrived. This system checks first, before anyone is asked to pay again.</p>
+      <sub>In use today</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://harishmurugan.com/work/banking-customer-360-gcp/"><img src="assets/work-banking-customer-360-gcp.webp" width="100%" alt="Drawing of one customer’s record with matching totals"></a>
+      <h3><a href="https://harishmurugan.com/work/banking-customer-360-gcp/">Banking data, all in one place</a></h3>
+      <p>Customers, accounts, loans and payments usually live in separate systems. I brought them together in BigQuery, with the totals checked at every step.</p>
+      <sub>Personal project</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://harishmurugan.com/work/ai-support-automation/"><img src="assets/work-ai-support-automation.webp" width="100%" alt="Drawing of support tickets sorted into columns"></a>
+      <h3><a href="https://harishmurugan.com/work/ai-support-automation/">Less sorting, more helping</a></h3>
+      <p>Support staff spent their time sorting tickets and reading long threads. Now that’s done for them, and a person still reviews every reply.</p>
+      <sub>Partly in use, still growing</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://harishmurugan.com/work/ecommerce-analytics-platform/"><img src="assets/work-ecommerce-analytics-platform.webp" width="100%" alt="Drawing of a best-sellers chart"></a>
+      <h3><a href="https://harishmurugan.com/work/ecommerce-analytics-platform/">What a store’s data is saying</a></h3>
+      <p>Sales, stock, customers and clicks all arrive in different shapes. This turns them into tables on Azure that answer questions about customers and products.</p>
+      <sub>Personal project</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://harishmurugan.com/work/supply-chain-data-platform/"><img src="assets/work-supply-chain-data-platform.webp" width="100%" alt="Drawing of a parcel’s journey from warehouse to shop"></a>
+      <h3><a href="https://harishmurugan.com/work/supply-chain-data-platform/">What changed, and when</a></h3>
+      <p>Supply chain data from APIs, a database and files, brought together in Snowflake. It loads only what’s new and remembers how things looked before.</p>
+      <sub>Personal project</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://harishmurugan.com/work/enterprise-crm-operations-platform/"><img src="assets/work-enterprise-crm-operations-platform.webp" width="100%" alt="Drawing of one record for every customer"></a>
+      <h3><a href="https://harishmurugan.com/work/enterprise-crm-operations-platform/">One system to run the business on</a></h3>
+      <p>Customer records, support, ledger entries, calls and attendance used to live in separate places. I built and looked after the one system that holds them all.</p>
+      <sub>In use today</sub>
+    </td>
+  </tr>
+</table>
 
-- Python, Pandas and NumPy ETL workflows that extract, validate, reconcile and integrate data from CRM, billing and accounting systems
-- PostgreSQL schema design, indexing and query tuning that made business reporting **25% faster**
-- Webhook-driven transaction ingestion and automated payment reconciliation, with Celery background jobs
-- LLM document pipelines that improved invoice field-extraction accuracy by **81%**, and AI ticket classification that cut manual triage by **35%** (OpenAI and Anthropic APIs)
-- RAG with embeddings and vector search, FastAPI, Django and Flask APIs, and AWS EC2 and RDS in production
+<sub>The pictures are drawings with made-up amounts, not screenshots of real systems. There are six more projects on <a href="https://harishmurugan.com/#work">my site</a>.</sub>
 
-**Python Data Engineer** · Good Domain Registry &nbsp;<sub>DEC 2022 – APR 2023</sub>
+## Where I’ve worked
 
-- Python data applications and REST APIs over 30,000+ domain lifecycle and customer records
-- Automated KYC checks, payment reminders and structured dataset uploads over FTP
+**Data Engineer, Square Brothers** · July 2023 to December 2026<br>
+I built the Python and SQL pipelines that brought data from several business applications into one PostgreSQL database for CRM, billing, accounting and financial reports, and checked it on the way. I also worked on payment reconciliation, dashboards, and AI that reads invoices and sorts support tickets.
 
-### 02 / Selected work
+**Full Stack Developer, Good Domain Registry** · March 2022 to April 2023<br>
+I built Python and SQL modules that processed application data, wrote the queries behind business reports, and automated the cleaning and checking of data.
 
-Each one has a full case study on [harishmurugan.com](https://harishmurugan.com/#work), with an architecture diagram drawn on synthetic data.
+## What I work with
 
-| Project | In one line | Stack |
-|---|---|---|
-| [Banking Customer 360 on GCP](https://harishmurugan.com/work/banking-customer-360-gcp/)<br><sub>Personal project</sub> | Every customer, account, loan and payment in one trusted warehouse. | PySpark · BigQuery · Dataflow · Pub/Sub · Composer |
-| [E-Commerce Customer & Product Analytics](https://harishmurugan.com/work/ecommerce-analytics-platform/)<br><sub>Personal project</sub> | From raw clicks and orders to answers about customers and products. | PySpark · Databricks · Delta Lake · BigQuery · Airflow |
-| [UPI Payments & Reconciliation](https://harishmurugan.com/work/upi-payments-reconciliation/)<br><sub>Production</sub> | Telling a failed attempt apart from money actually received. | Django · Webhooks · Bank UPI API |
-| [AI Support Automation & Knowledge Retrieval](https://harishmurugan.com/work/ai-support-automation/)<br><sub>Partly in production</sub> | Helping support staff read less and answer better. | OpenAI & Anthropic APIs · Embeddings · RAG |
-| [GST E-Invoicing Infrastructure](https://harishmurugan.com/work/gst-e-invoicing-infrastructure/)<br><sub>Production</sub> | Compliance as a step in billing, not a separate chore. | Python · Django · IRP API |
-| [Tally Accounting Automation](https://harishmurugan.com/work/tally-accounting-automation/)<br><sub>Production</sub> | End-of-day accounting, without re-keying. | Python · Django · Tally XML |
+**At work:** Python, SQL, PostgreSQL, Pandas, Celery, FastAPI, Django, Flask, Power BI, OpenAI API, Anthropic API, Docker, GitHub Actions, Linux
 
-<sub>Five more, from a multi-branch POS to an iOS finance app, are on [harishmurugan.com/#work](https://harishmurugan.com/#work).</sub>
+**In my own projects:** PySpark, Spark SQL, Databricks, Delta Lake, BigQuery, Pub/Sub, Dataflow, Apache Beam, Airflow, Azure Data Factory, Synapse, Event Hubs, Snowflake, dbt, LangGraph
 
-### 03 / Toolbox
+**Also familiar with:** Kafka, Scala, Dataproc, Delta Live Tables, Unity Catalog, LangChain, vector search
 
-| Area | Tools |
-|---|---|
-| **Google Cloud** | BigQuery · Cloud Storage · Dataflow · Dataproc · Pub/Sub · Cloud Composer · Vertex AI |
-| **Data engineering** | ETL / ELT · batch & incremental loads · CDC · bronze / silver / gold layers · validation · reconciliation |
-| **Big data & warehousing** | Spark & PySpark · Databricks & Delta Lake · Kafka · Snowflake · star schemas · SCD Type 1 & 2 |
-| **Orchestration** | Apache Airflow · Cloud Composer DAGs · AWS Glue workflows · Celery |
-| **Languages & databases** | Python · SQL · Pandas & NumPy · PostgreSQL · MongoDB · Bash |
-| **GenAI** | OpenAI & Anthropic APIs · LLM extraction & classification · RAG · embeddings & vector search · LangChain · evals |
-| **Backend & APIs** | Django & DRF · FastAPI · Flask · REST · webhooks |
-| **Cloud, DevOps & BI** | AWS (S3, Glue, Redshift, Athena, Lambda, EC2, RDS) · Docker · GitHub Actions · Jenkins · Linux & Nginx · Power BI |
+## Code you can read here
 
-### 04 / Open source
+- [**moneta**](https://github.com/theharishpro/moneta): a money app for iPhone, built on proper double-entry bookkeeping. In testing, not released.
+- [**llm-cost-cli**](https://github.com/theharishpro/llm-cost-cli): estimates token counts and cost for prompts across OpenAI, Anthropic and Google models
+- [**hbench.sh**](https://github.com/theharishpro/hbench.sh): a benchmark for Linux servers
+- [**django-whois-lookup**](https://github.com/theharishpro/django-whois-lookup): looks up who owns a domain
+- [**tradingstrategies**](https://github.com/theharishpro/tradingstrategies): technical indicators from price data
 
-| Repo | What it does | |
-|---|---|---|
-| [**llm-cost-cli**](https://github.com/theharishpro/llm-cost-cli) | Estimates token counts and API cost for prompts across OpenAI, Anthropic and Google models | Python |
-| [**hbench.sh**](https://github.com/theharishpro/hbench.sh) | Linux server benchmarking script | Shell |
-| [**django-whois-lookup**](https://github.com/theharishpro/django-whois-lookup) | Django app that fetches and formats domain WHOIS data | Python |
-| [**tradingstrategies**](https://github.com/theharishpro/tradingstrategies) | Technical indicators from OHLCV CSV data | Python |
+## Certificates and education
 
-### 05 / Credentials
-
-- **PCEP: Certified Entry-Level Python Programmer** · Python Institute · Oct 2024 · [verify](https://verify.openedg.org/?id=4GCM.7nKY.Ft2R)
-- **B.E., Computer Science and Engineering** · Velammal Engineering College · 2020–2024 · CGPA 8.16
-
-### 06 / Approach
-
-> I treat data like the financial records I started with: it has to be correct before it is fast. I model it deliberately, validate and reconcile it at every layer, load it incrementally instead of rebuilding it, measure a query before tuning it, and keep pipelines observable so a failure is never silent.
+- Microsoft Certified: Azure Databricks Data Engineer Associate, December 2026
+- [PCEP: Certified Entry-Level Python Programmer](https://verify.openedg.org/?id=4GCM.7nKY.Ft2R), Python Institute, October 2024
+- B.E., Computer Science and Engineering, Velammal Engineering College, 2020 to 2024
 
 <br>
 
-<a href="https://harishmurugan.com"><img src="assets/footer.svg" width="100%" alt="Harish Murugan, Data Engineer, Chennai, India"></a>
-
-<p align="center"><sub>The quickest way to reach me is <a href="https://www.linkedin.com/in/harishbytes/">LinkedIn</a> or the contact form on <a href="https://harishmurugan.com/#contact">harishmurugan.com</a>.</sub></p>
+<a href="https://harishmurugan.com/#contact"><img src="assets/footer.svg" width="100%" alt="Write to me. If you have a data problem you’d like to talk through."></a>
